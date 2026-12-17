@@ -11,11 +11,19 @@ import { GUIDES } from '@/lib/guides';
 import { buildMetadata, faqJsonLd, websiteJsonLd } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Online Calculators — Free Tools for Math, Finance & More',
+  title: 'Free Online Calculators for Math, Finance & More | CalcWisePro',
   description:
     'Use free online calculators for percentages, loans, BMI, GPA, dates and unit conversions. Fast, easy-to-read results that work on any device, with no signup.',
   path: '/',
-  keywords: ['online calculators', 'free online calculators', 'online calculator', 'free calculators', 'calculator tools'],
+  keywords: [
+    'free online calculators',
+    'online calculators',
+    'free calculator tools',
+    'math calculators',
+    'financial calculators',
+    'everyday calculators',
+    'online calculation tools'
+  ],
 });
 
 const BENEFITS = [
